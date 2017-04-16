@@ -14,6 +14,7 @@ The Poly Reorder tool simultaneously walks the topology of two meshes from topol
 
 ## Plugin Contents
 ### Tools
+- [polyReorderCtx](https://github.com/yantor3d/polyReorder/wiki/Poly-Reorder-Tool)
 
 ### Commands
 - [polyReorder](https://github.com/yantor3d/polyReorder/wiki/Poly-Reorder-Command)
